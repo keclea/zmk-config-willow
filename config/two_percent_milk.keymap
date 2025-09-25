@@ -15,8 +15,14 @@
         default_layer {
             display-name = "Default Layer";
             bindings = <
-                &kp X
-                &kp Z
+                &kp Q
+                &kp W
+                &kp E
+                &kp R
+                &kp T
+                &kp Y
+                &kp U
+                &kp I
             >;
         };
     };
